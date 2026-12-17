@@ -1,0 +1,9 @@
+{
+  "name": "STUDY HUB",
+  "short_name": "STUDY HUB",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101820",
+  "theme_color": "#101820",
+  "icons": []
+}
